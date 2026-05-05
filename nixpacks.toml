@@ -1,0 +1,9 @@
+[phases.setup]
+nixPkgs = ["nodejs", "nodePackages.serve"]
+
+[phases.install]
+cmds = [
+    "cd backend && npm install",
+    "cd bot && npm install",
+    "cd frontend && npm install && npm run build"
+]
